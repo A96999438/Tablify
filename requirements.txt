@@ -1,0 +1,14 @@
+camelot-py[cv]
+pdfplumber
+openpyxl
+pandas
+PyMuPDF
+pytesseract
+Pillow
+pdf2image
+opencv-python
+numpy
+
+
+
+
