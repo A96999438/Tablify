@@ -8,7 +8,7 @@ Pillow
 pdf2image
 opencv-python
 numpy
-
+python
 
 
 
